@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(PYTHONUTF8=1 python -c \"import random; random.seed\\(1\\); exec\\(open\\('guess_number.py', encoding='utf-8'\\).read\\(\\)\\)\")",
+      "Bash(python -c \"import pandas\")",
+      "Bash(pip install *)",
+      "Bash(python score_summary.py)",
+      "Bash(python -c \"import matplotlib\")",
+      "Bash(start score_summary.html)"
+    ]
+  }
+}
